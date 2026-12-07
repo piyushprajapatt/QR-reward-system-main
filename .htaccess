@@ -1,0 +1,5 @@
+Options -Indexes
+<FilesMatch "^(config\.php|loyalty\.php|migration_v3(?:1|2)?\.sql|schema\.sql|database\.sql|README\.txt|[A-Z_]+\.md|README\.md|\.env\.example|LICENSE-QR\.txt)$">
+Require all denied
+</FilesMatch>
+DirectoryIndex index.php
